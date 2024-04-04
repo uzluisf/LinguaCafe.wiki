@@ -30,6 +30,8 @@ LinguaCafe supports the following languages:
 
 > [!NOTE]  
 > Chinese: Mandarin language with simplified Chinese characters.
+>
+> **TODO:** Elaborate more here.
 
 # Library
 
@@ -53,31 +55,30 @@ Whenever you import some text into LinguaCafe, regardless of the source, you've 
 
 ## Imported text types
 
-<img width="1865" alt="image" src="https://github.com/uzluisf/LinguaCafe/assets/22332927/a7d38373-9044-4509-8a24-ca82eb4fc159">
-
 | Import source | Description |
 |:--------------|:------------|
 | Plain text | Paste text directly into a simple editor, which you can make into a chapter. |
 | Text file | Upload a text file and then make into a chapter. |
 | Ebook file | Upload an ebook file and make into a book. |
 | Youtube subtitle | Import the subtitle from a Youtube video by simply pasting the video URL into the **Youtube url** field and pressing <kbd>Enter</kbd> in your keyboard. This will grab the video's subtitle, which you can then edit, and make into a chapter. |
-| Subtitle file | Import text from subtitle file, which you can edit, and make into a chapter. |
+| Subtitle file | Import text from a subtitle file, which you can edit, and make into a chapter. |
 | Jellyfin's external subtitle | Import the text from a Jellyfin's external subtitle file, which you can make into a chapter. See [Configuring Jellyfin](usage#jellyfin) for more info on how to configure it. |
 | Webpage | Import the text from a website using the page URL. You simply paste the URL into the **Website url** field and press <kbd>Enter</kbd> in your keyboard. This will grab the page's text, which you can then edit, and make into a chapter. |
 
 # Reading
 
-Supplementing your language learning with LinguaCafe boils down to reading and reviewing the words you're learning in context. When you first start reading, all your words will be new, which means you haven't seen them before in LinguaCafe.  
+Supplementing your language learning with LinguaCafe boils down to reading and reviewing the words you're learning in context. The first time you start reading in LinguaCafe, all your words will be new, which means you haven't seen them before in LinguaCafe. As you read more, the number of words you don't known will naturally decrease.
 
-Whenever you select a word you don't know, and you add a translation for it, be it from the built-in vocabulary search or manually, you will start to learn this word. As you review the words you're learning, you start getting closer to learning them. Once you learn a word, this word becomes known.
+Whenever you select a word you don't know, and you add a translation for it, be it from the built-in vocabulary search or manually, you will start to learn this word. As you review the words you're learning, you start getting closer to learning them. Once you learn a word, this word becomes known. If you already know a word, you can mark it as known manually so it doesn't show up in reviews.
 
 There are words you don't want to learn or simply want to ignore, for example proper nouns, foreign words, etc, which is why LinguaCafe also allows you to ignore words, in which case they won't count towards the learned word statistics.
 
-We can summarize the words by level in LinguaCafe as follows:
-- **New**, words that you haven't seen before, or haven't started to learn yet.
+In LinguaCafe, we can summarize the words by level as follows:
+
+- **New**, words that you haven't seen before, haven't started to learn yet, or haven't marked as known or ignored.
 - **Learning**, words that you're currently learning. LinguaCafe uses integers in the range from 1 to 7 to determine how often these should appear in reviews. The closer a word is to 0, the closer you're to learning it and the less it appears in reviews.
-- **Known**, words that have reached the level 0 via reviews or that you checked in the **Vocabulary sidebar** by clicking the checkmark.
-- **Ignored**, words that you've explicitly ignored by clicking the cross in the **Vocabulary sidebar**. 
+- **Known**, words that have reached the level 0 via reviews or that you checked in the **Vocabulary Sidebar** by clicking the checkmark.
+- **Ignored**, words that you've explicitly ignored by clicking the cross in the **Vocabulary Sidebar**. 
 
 New words and words you're currently learning are highlighted, however the colors used depend on the theme you're using. Here's a summary for the default themes:
 
@@ -87,26 +88,22 @@ New words and words you're currently learning are highlighted, however the color
 | Dark | Yellow | Green | No highlighting | No highlighting |
 | Eink | Underlined | Black | No highlighting | No highlighting |
 
-In addition to saving words, LinguaCafe also allows you to save multiple words as a **phrase**. With your mouse, left-click on a word and drag it onto the next one until you've selected all the adjacent words you want. When you're done selecting words, the **New phrase** pop-up will come up where you can add a translation for the phrase, set its level, and save it.
+In addition to saving words, LinguaCafe also allows you to save multiple words as a **phrase**. With your mouse, left-click on a word and drag it onto the next one until you've selected all the adjacent words you want. When you're done selecting words, you can add a translation for the phrase in the **Vocabulary Sidebar** or pop-up **Vocabulary Box**, set its level, and save it.
 
 When you reach the end of a chapter, you can click the **Finished reading** button to set all words in the chapter to known. 
 
->[!CAUTION]
->The effect of clicking the **Finished reading** button cannot be undone, thus exercise some caution when clicking it. If you don't know all the words in the chapter and/or you don't want to set them all to known, then don't click it. Words that have been set to anything, such as known, cannot be reverted back to new.
+> [!NOTE]
+> The effect of clicking the **Finished reading** button cannot be undone, thus exercise some caution when clicking it. If you don't know all the words in the chapter and/or you don't want to set them all to known, then don't click it. Words that have been set to anything, such as known, cannot be reverted back to new.
 
 # Review
 
-After reading your texts and creating highlighted words and phrases, you can review them on the **Review page**. You can review words from a specific **book**, **chapter**, or you can review them all at once.  
-
-![Review](/GithubImages/LibraryCover.jpg)
+After reading your texts and creating highlighted words and phrases, you can review them on the **Review**. You can review words from a specific book, chapter, or you can review them all at once.  
 
 LinguaCafe uses a spaced repetition system (SRS) similar to the Leitner system, but you can export your highlighted cards to Anki or other SRS software if you want. To update LinguaCafe's SRS settings, head over to **Admin** > **Reviews**, and follow the instructions.
 
 # Goal Tracking
 
-LinguaCafe tracks how many words you read, highlight and review daily. You can view and edit your daily goals on the **Home page**, and you can see your progress over time on the **Calendar**.  
-  
-![Goal Tracking](/GithubImages/LibraryCover.jpg)
+LinguaCafe tracks how many words you read, highlight and review daily. You can view and edit your daily goals on the **Home** page, and you can see your progress over time on the **Calendar**.  
   
 You can also view your all time statistics on the bottom of **Home page**.
 
@@ -114,21 +111,15 @@ You can also view your all time statistics on the bottom of **Home page**.
 
 In LinguaCafe, you can search, edit and export your words on the **Vocabulary** page.
 
-![Vocabulary](/GithubImages/LibraryCover.jpg)
-
 # Dictionaries
 
-LinguaCafe comes with no dictionary files by default, but you can download and import them from different sources. Check [Importing dictionaries](./importing-dictionaries.md) for how to implement dictionaries into LinguaCafe.
+LinguaCafe comes with no dictionary files by default, but you can download and import them from different sources. Check [Importing dictionaries](usage#importing-dictionaries) for how to import dictionaries into LinguaCafe.
 
-![Dictionaries](/GithubImages/LibraryCover.jpg)
-
-You can also use DeepL translator, which allows you to translate 500.000 characters/month for free with machine translation.
+You can also use DeepL translator, which allows you to translate 500.000 characters/month for free with machine translation. To access the Deepl API, you'll need to create an [API key](https://support.deepl.com/hc/en-us/articles/360020695820-API-Key-for-DeepL-s-API) and add it in **Admin** > **API** > **DeepL**.
 
 # Kanji and radicals
 
 You can view information about the kanji you know.
-
-![Kanji and radicals](/GithubImages/LibraryCover.jpg)
 
 # Anki
 
@@ -136,7 +127,7 @@ Currently Anki is supported if your server and Anki run on the same PC and have 
 
 To set up an Anki's connection, head over to **Admin** > **API** >**Anki**.
 
->[!NOTE]
+> [!NOTE]
 >
 >Future versions of LinguaCafe won't have this requirement.
 
@@ -145,5 +136,4 @@ To set up an Anki's connection, head over to **Admin** > **API** >**Anki**.
 LinguaCafe comes with a light, dark and e-ink theme.  
   
 Mobile view is also supported. You can use LinguaCafe from any device that has a browser and at least 340px wide screen.
-
 
